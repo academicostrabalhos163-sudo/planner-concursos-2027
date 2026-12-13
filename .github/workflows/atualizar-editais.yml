@@ -1,0 +1,171 @@
+name: Atualizar Editais Amapa (Diario - Todos)
+
+on:
+  schedule:
+    # Roda todo dia as 07:00 no horario de Macapa (10:00 UTC)
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  captar-editais:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Buscar todos os editais do Amapa e atualizar editais-ap.json
+        run: |
+          python - << 'EOF'
+          import json
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone, timedelta
+          import hashlib
+
+          TZ_AP = timezone(timedelta(hours=-3))
+          agora = datetime.now(TZ_AP).isoformat(timespec='seconds')
+
+          try:
+              with open('editais-ap.json', 'r', encoding='utf-8') as f:
+                  db = json.load(f)
+          except Exception:
+              db = {"atualizado_em": agora, "fonte": "GitHub Actions · Todos os Concursos do Amapá", "editais": []}
+
+          existentes = {item['id']: item for item in db.get('editais', [])}
+          titulos_existentes = {item['orgao'].lower() for item in db.get('editais', [])}
+
+          # Busca abrangente em todo o Estado do Amapa (todas as areas, inclusive policial e municipios)
+          urls = [
+              "https://news.google.com/rss/search?q=(edital+OR+concurso+OR+%22processo+seletivo%22)+(Amapa+OR+Macapa+OR+Santana+OR+%22Laranjal+do+Jari%22+OR+Oiapoque)&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+              "https://news.google.com/rss/search?q=(concurso+OR+edital)+(PMAP+OR+PCAP+OR+IAPEN+OR+%22Policia+Penal%22+OR+%22Guarda+Municipal%22+OR+Bombeiros)+Amapa&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+              "https://news.google.com/rss/search?q=(concurso+OR+edital)+(TCE-AP+OR+CGE-AP+OR+AMPREV+OR+SEED-AP+OR+UNIFAP+OR+UEAP+OR+IFAP+OR+TJAP+OR+DPE-AP)&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          ]
+
+          # Apenas descarta noticias policiais de crime/ocorrencia que nao sejam concursos
+          ruido_ocorrencia = ['preso em flagrante', 'homicidio', 'latrocinio', 'apreensao de drogas', 'operacao policial prende', 'assalto']
+
+          def classificar_area(texto):
+              t = texto.lower()
+              if any(k in t for k in ['policia', 'policial', 'pmap', 'pcap', 'iapen', 'penal', 'guarda', 'bombeiro', 'cbmap', 'militar', 'delegado', 'seguranca']):
+                  return "Policial / Segurança"
+              if any(k in t for k in ['tribunal', 'tce', 'controladoria', 'cge', 'auditor', 'defensoria', 'dpe', 'tjap', 'trt', 'tre', 'ministerio publico', 'mpap']):
+                  return "Controle / Tribunais"
+              if any(k in t for k in ['educacao', 'seed', 'semed', 'professor', 'ueap', 'ifap', 'unifap', 'escola']):
+                  return "Educação / Administrativo"
+              if any(k in t for k in ['prefeitura', 'municipal', 'camara', 'macapa', 'santana', 'jari', 'oiapoque', 'pedra branca', 'mazagao', 'porto grande']):
+                  return "Municipal / Geral"
+              return "Administrativo / Gestão"
+
+          def inferir_materias(texto):
+              t = texto.lower()
+              base = [
+                  "Língua Portuguesa",
+                  "Raciocínio Lógico e Estatística",
+                  "Noções de Informática",
+                  "Direito Constitucional",
+                  "Direito Administrativo"
+              ]
+              if any(k in t for k in ['policia', 'policial', 'pmap', 'pcap', 'iapen', 'penal', 'guarda', 'bombeiro', 'cbmap', 'militar', 'delegado', 'seguranca']):
+                  base += [
+                      "Direitos Humanos e Acessibilidade",
+                      "Ética e Integridade Pública",
+                      "Direito Penal",
+                      "Direito Processual Penal",
+                      "Legislação Penal Especial e Extravagante"
+                  ]
+              elif any(k in t for k in ['tribunal', 'tce', 'controladoria', 'cge', 'auditor', 'contas']):
+                  base += [
+                      "AFO e Orçamento Público",
+                      "Licitações e Contratos Administrativos",
+                      "Controle Externo e Auditoria",
+                      "Governança Pública e Gestão de Riscos"
+                  ]
+              elif any(k in t for k in ['educacao', 'seed', 'semed', 'professor', 'ueap', 'ifap', 'unifap']):
+                  base += [
+                      "Administração Geral, Pública e Materiais",
+                      "Políticas Públicas",
+                      "Ética e Integridade Pública",
+                      "Legislação Educacional (LDB / ECA)"
+                  ]
+              else:
+                  base += [
+                      "Administração Geral, Pública e Materiais",
+                      "Arquivologia",
+                      "Ética e Integridade Pública"
+                  ]
+              return base
+
+          novos_itens = []
+          vistos_rodada = set()
+
+          for u in urls:
+              try:
+                  req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      xml_data = resp.read()
+                  root = ET.fromstring(xml_data)
+                  for item in root.findall('.//item')[:20]:
+                      title_el = item.find('title')
+                      link_el = item.find('link')
+                      if title_el is None:
+                          continue
+                      titulo = title_el.text.strip()
+                      link = link_el.text.strip() if link_el is not None else "https://diofe.portal.ap.gov.br"
+                      t_low = titulo.lower()
+
+                      if any(r in t_low for r in ruido_ocorrencia):
+                          continue
+                      if not any(k in t_low for k in ['edital', 'concurso', 'selecao', 'seletivo', 'vagas', 'certame', 'banca', 'inscricoes', 'inscrições']):
+                          continue
+                      if any(titulo.lower() in ex or ex in titulo.lower() for ex in titulos_existentes):
+                          continue
+
+                      eid = 'auto-' + hashlib.md5(titulo.encode('utf-8')).hexdigest()[:10]
+                      if eid not in existentes and eid not in vistos_rodada:
+                          vistos_rodada.add(eid)
+                          area = classificar_area(titulo)
+                          novos_itens.append({
+                              "id": eid,
+                              "orgao": titulo[:95],
+                              "cargo": f"Conferir cargos no edital ({area})",
+                              "area": area,
+                              "esfera": "Amapá (Captado automaticamente)",
+                              "status": "Aberto / Previsto",
+                              "banca": "Conferir no link",
+                              "vagas": "Ver edital",
+                              "remuneracao": "Ver edital",
+                              "prazo": f"Captado em {datetime.now(TZ_AP).strftime('%d/%m/%Y')}",
+                              "link": link,
+                              "novo": True,
+                              "materias": inferir_materias(titulo)
+                          })
+              except Exception as err:
+                  print("Aviso ao ler feed:", err)
+
+          if novos_itens:
+              for old in db.get('editais', []):
+                  old['novo'] = False
+              db['editais'] = novos_itens + db.get('editais', [])
+
+          db['fonte'] = "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)"
+          db['atualizado_em'] = agora
+          with open('editais-ap.json', 'w', encoding='utf-8') as f:
+              json.dump(db, f, ensure_ascii=False, indent=2)
+          print(f"Concluido. Novos editais adicionados: {len(novos_itens)}")
+          EOF
+
+      - name: Salvar atualizacao no GitHub
+        run: |
+          git config user.name "Radar Concursos AP Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add editais-ap.json
+          git diff --staged --quiet || git commit -m "Atualiza todos os editais do Amapa automaticamente"
+          git push
