@@ -1,7 +1,105 @@
 {
-  "atualizado_em": "2026-12-17T07:34:28-03:00",
+  "atualizado_em": "2026-12-18T07:35:11-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-a31ed63289",
+      "orgao": "Prefeitura de Santana de Parnaíba-SP abre 14 vagas de até R$ 15 mil - Ache Concursos",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 18/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUg5b1ZPcHBWbUhaUFB5b2RKTkpxb3IyYm1lQjN1WlpwXzM1dUtGU2x4ZGd5NkdWV213czdtUjhaazl4d0NNQjYzekNVS0JJUGd5VnE1RDNOZ2cyQnNyNE43OGxQWExvTm0tc2ItTm9FaDRTNExBTTVnZkhjb0pTTUM5MWZ6VWlnemdab0Q3MUpjLWx0TUNLdk40djdoT2hVNnVZZ21WZzQzUndHT0tOZGRrWGVSSjQ?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-7b65b62484",
+      "orgao": "Prefeitura de Santana prorroga prazo de inscrição para concurso da Guarda Civil Municipal até 3",
+      "cargo": "Conferir cargos no edital (Policial / Segurança)",
+      "area": "Policial / Segurança",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 18/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcXN2Q1lZUTVmdk9hblBfejVUQ1BxVjJWcEcxNTREcHZITUVCZS1TSWhkWExyN2ZqMXNBQ05sTzlBVFZqWFR6WkN1RU1CZ1dzbGpkT1hNcnp4bHg0eEZyZXRZWmtmb1RGMXFZLWNHd2xNbFFDWWR0MDJpWTRBYmxxWkhsdTlMVjdBcG5aWWFOLXJBNHV6MUNDdU94RUhUaE1BRGRXcVBKakh5MmlsWWV0dFEyUmFMbWpFOWNoSDRwcldzNXJYWElrVkwtV3ZlVzA?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Direitos Humanos e Acessibilidade",
+        "Ética e Integridade Pública",
+        "Direito Penal",
+        "Direito Processual Penal",
+        "Legislação Penal Especial e Extravagante"
+      ]
+    },
+    {
+      "id": "auto-463566ed0f",
+      "orgao": "Concurso PC-AP 2026: Sai edital com 396 vagas de até R$ 31 mil - Ache Concursos",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 18/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS3ZwLWcxdWJ0WFRDdjMyZ1BwZ0owQXIwcVRnLUtBQ092dC04a1QwcmZVYlVmOVpqamNrZVBwMDZxNHhzZU1JdG9FamdNNF9FUDdlUlpla0NBdnNuWEtXXzh6Nm8ybkZXUVA5dWVYVWw1RnZYak01NjNzMFIyd0hlSlpVWHZELU95LURPbGFnamppVGZIU3BubC13WTVrcmJlaGNrQUx4Sy0?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-db90f5d20c",
+      "orgao": "Cadastro reserva do concurso do CBM-AP de 2022 é zerado com convocação de 155 candidatos - Diár",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 18/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmNsVWk1alVfbGJSQ2JlM1FtUks5NC1YUTF5MHJYWFdiMUU0WjU4eVdYSkFnSTM5THM1cHRjTmN0bGhnUXJCa2YzSGdYZ1gtaTZWcVhPWkJ5QVExbUljbGdndWNFcVR0eXNnb2ZTMUxwb29wNXRmMUt2VTAyY1hDaWpfbEc2eThmSmRPS2Z3Ny1aREVpY25UOWxBVXZYdkJFVTBxTlptcjBPQWw2dm51WHFzS1FfaVNCYzItSkg1N0ZpRXVxX3VVWjNBTUFELS1ZX01BalhR?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
     {
       "id": "auto-50be06e691",
       "orgao": "Prefeitura de Santana de Parnaíba SP abre concurso com 14 vagas para médicos - Qconcursos Folha",
@@ -14,7 +112,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUZQa09fOGhESHh0WHZWT2ZNWWh5UjZUSkgzUkZ5cXcwVkF2MEVtdGt0cnFlal9Rb2tLeDdHMXhmRjB4SlBjSWpKWUhUWGs4cGR2VGx2eWNXVnJlc0RsRi1oS3FxblE1RmFxdGhKODB3Y0RJb2lsVFQ0NVBYQnRPemtzXzI0THp4WC0xb2ZqdlJ0eGc5b0tSOENLdVUyN21UYUJQc0tYODRoaWc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +136,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWN1d0VhdTlqYVR1N0NxZzNPVTJBaWRncnlLc1RuVmZjMFVyOWpHVmlJUS1KMHF4NkZwd29EWTgwc2JOTXJWSmw4VjVZTmtBWk5ZNlU1V1NXUmZWZTB3djdtMHNPbUVOM1dOaVQ1REpiRm1ENjJqaUlScF94TUFCUk9zZHpCdVJaU25MMU90OUx2cDBhV1BvckNrSUxxNXBEdDZyU0dBN0lVc21hWlYyS1hpXzVnLUdfOGFtVlYtLWxZN1liZ0RNaEJROHE3dGJYa0E?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -62,7 +160,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWVqeEN5Z0EtQkV2dVJHTjhUVzJGV2FaNEtLZEJjeGdMOXE3T1kyY2wwWkxVeWxCdEhUZzlZZDlKQUxocGVYeDg0LThXSE9MNkNOMG1NR0FZbFpJQjJ6dFRscDJ5MDBfTkJUbkRLcHZnS2pXQnMzZWZBS29sclFOeUVnUHRBRHB5UHQya1pVNWNjbHN6bGIxSg?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -88,7 +186,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0pGOEw4WGZ5cHlNVXhzeTdKdldHWGswYk5MMlZDMUZ6X2tDTjJ0SC02M251emV5aWZUeVVpckRzTHd5TnJ5SFRZV0g0Znh0djRFZ3JMZkxQZC03Zm5wS3FYTGFtQnFPX29Fc2FfMk0xTDhXNXF1b0xxSTAwTkxBY3NzNDBIOHBuN3A4VzNab3BTaDYtZE9tc011bzF4YkE?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -114,7 +212,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CY05FY1RHeC1lM0ZWVENmQzQ0bnA5SVFDblhRT2tSNlN4emFEWExfdjlOSkRVS1VGNURHOWxBdzBuVzhqTEoyS0RlSFVfOHFLYm00dG1OQmlXSGhzNDdJZTdjWVJ4ZVZ5VzhTNnFjRkc5RlVwekpoaGFCdw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -138,7 +236,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPdGVGT0VlcDlUNUQwXzktWG9oVXdISjFuZ3R4SUpzTW5UbGpBNjY1UDA2WUhRZUxycVd6ZzdiOV9nbFJ1a09KV1VyQWI1WUdHV1FFQ0d0TkZDUXdFckJENnNsbW1TUnJZZTFjUkJR?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -162,7 +260,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 17/12/2026",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVlpCYW1GdlV4TDhZclZyYm9XUXdXTzN2My1wVlFHY0ZEU0FvcWdJaFNHNHk2LWtHRXN2X2MtY0xreTlxaWVWLU5sTW9qclFDLW9wVkg2UXp2Z0NfTGRHa1ZNUjFFVTRrSjc3R0pZX0IwQ2twTEpSVmZxWHlqcUZ3OQ?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
