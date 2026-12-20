@@ -1,7 +1,127 @@
 {
-  "atualizado_em": "2026-12-19T07:23:56-03:00",
+  "atualizado_em": "2026-12-20T07:25:00-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-4a8a3e82a7",
+      "orgao": "Bahia abre concurso para procurador do Estado com 20 vagas e salário básico de R$ 11,2 mil - G1",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 20/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmQ4TXdJMGhFVnBXUkFaMlprc1VzTWxFYzFrbVB4TjBuS3pXWGUtR3JBemZRMmZNcjBodXVMZ0xzdjdDZlFPVEh5T2UydWdtY3RCRVlpMzk1enc4TDJ0cXpCanhZTkk4Z0EwdFR4bXByV0RxQllHeGlSMDk0YUx2OXJ5SklzVUluMHVBOTVXUUtQMTUtcmd4SFVWUW45NXg3X2pkQWRSSmR4Q2V2a2VMV3VFclVQSHVtUXBGcXFHUFFfLVhzTndRak9XZ3dWZGk3dUNQZ3B2bDctaWloUEY4cmwwNWtHN1hNNF9uOUhB0gH8AUFVX3lxTFBFNUJGZTRKQTR2WXVtR1BDSVU5eEdHWDFBOGNVNFJONTJyNUtKdnNIcFRUQTBxc0Q1Vm81UG5QYm5qNDEzSk1HOEdiVnM2N0hWUUxWSEtkT0FmMjdRZERoeDN3bTNyY3U3V3lsTzYxZjVCdXhIQ21DQ1ptamNzb3o1VWlJV3V5dlVkdm9QTDhjYVNtcW9URE9nZDhield4eG8yeVdpNThvODdrbXZjLXRnMEFtYkRnU2FULUFLeGFIMW4wMzVfS0pBajMzTUg1MnpYcHltcjNyVWtTSjhQNmVmVUxobFVmamxCU2ZBR3RJLWxuWXhuTW5RMEphTw?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-48daa39301",
+      "orgao": "Câmara de Feira deve anunciar até segunda-feira empresa responsável por concurso público - De O",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 20/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjU4MmJPYnVua1B4Z2hoX3dYTG5FTU8wZkNBclBOeV9icXhGOWdSbUxiRmtya0YxNTJIUnozQ1hpaHp3VHNFcldBeTlZd0ptdno4bklkcURURGRTODc4QlBHWFBDUHlmVGxDbndwUnpraTM1b0Q2ejJsY01HTTFCTjUxQktvRjBjUG5OeWNMb2pKVnFZbTZSVFVKNG5HUE5HdTFZOU41T21kS0ZoRWJwN3NOUzlnbV82aHdF?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-ebef95773c",
+      "orgao": "Prefeitura de Santana da Boa Vista (RS) abre concurso com 25 vagas e cadastro reserva - Sou Enf",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 20/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdzI5LVJqbVl2MWFURW1lNUptalJhYUVRYUdmRmNRNXZsOVJGYkwyNXdYdTZiQ1RkaGpXM29WMkdCY3dtbmM1bUg2T1B6Skt4bENhWUFYSzY5bF9kMTRTNDg1OTZmZkhHS3gxSXZlRWdCMzU0aWZRenBwaFlmV3h1Wlh1WEdvdHRtTnhMRzJITEJLUGNuZWdSNnZFcEZKRXlSUHFkNk9ja2VkMnJGSlRtOWdoVkxDVk9DM1lucG5RZU5GY1JE?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-578ade8f95",
+      "orgao": "Concurso Sesa AP: confira as orientações para as provas - Qconcursos Folha Dirigida",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 20/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBleGx2MUtRZDdBb245YmxyYTVHTWJXd2ZhblQ1T1Fxa1dNQ2EyUS02QnVqNHpRejZ2XzQ2YkpTM0xncTdQVVRTUWR3Z19oV2NHSC1fRHpRejdYRW9RZ1VyN1dUclNlWWc4blM4M3hweVFXSGdKenZlZnZWQQ?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-bd54db2426",
+      "orgao": "Comissão do 1º concurso da Amprev é criada no AP; veja quais os próximos passos - G1",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 20/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaW9DdW95QXBack5DWXNYaV9yek1lT2YwNXNrb0U0ellNaW5Ma3pybk1uMVVFRkRCT1gzTmRYcTNvV2owTkpiVFdTN29XSWlnTXUxdHNsRVpGQ3ZrRVlZSFRUZ2xnc1ByV1NQakVSTVJKWjA2ZHFQYnVFTk9vUXA1MEl2ZEpSQ2JzclNfYXlfX2RzaUFNUVdMWDBlTVEtanJ2eDdWUkkyZ1BSUzBiRnVINHRGUEtjT1VrQXJYUEE0ZDZrdlZjMGxLUWgtSlAzd9IB3AFBVV95cUxQY1hXTnRCRHdxazdNeHJlaW96S21yOTF0OWRKbEtvcjBCUE1Uc2JxQTFoTTVLTXVPdTFBcUg4dVEwSVRWclBua3lULU0tMVlHckoyWDNsbUFaRGEtSUF1NmttdHBlSHEwNkhNMVVyR2NnQkRIUXhFNU1tR3lBRTEwS2Z5cndfRVdCalJCRkxpUnRsOVhkTjFMV0UtSTZCOEQ4OWw3NlBkMFBuR3picDAyVEYwaE9vNk5scF9IeTRraFpURTVVRFliclJ1U2g0Q1BvTmFKRzdId1NpbzFF?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
     {
       "id": "auto-877c746451",
       "orgao": "Concurso Santana de Parnaíba Saúde: inscrições encerradas - Estratégia Concursos",
@@ -14,7 +134,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOWNWVXFZUVdwOGhJb1hqTThJUFBreFRjaUVFQjBvcjg5dUNhWDBPOHc2ZURVSFBzWTNOd1hvUXJlUHptSHRUU2JrRlc3ME5ocGVIMi1qWnE0cUF2MUwzS2pqZzhEdUp5UW9Ebk1oUDNIY245ajF5SjR2LThQckFFNG1KV0XSAYoBQVVfeXFMUGxOY0cwMy12U0xXUV9DS2RQUHMyODJpX1VLcS1MdEZhWkYtenR3cXNaaEZMXzJqeTRjTk5mdkJyUnR3ZHpSb0ZoOFBvZkExa28zQ3dTZHpDLTdRWUhzenhtN3E3bEhGZnJyWXljYjdUUnFWVFl5TjBtd0lDb250V2ZxQ2xwVWhBTF9n?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +158,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktYY09oMlVGSENVSXYzeHBfVnU5Wm9yamVONjFjTmdFT1g5amNBLWZ0VC1PVEJEXzcydklDUDc4RlM1c0tURDM3bUVodk9FQ1pHUHg3S2wwSlE0M1NneldZeUdjT3E1N0RyQmdub2UtcFZ6UGdGcFBqS0Z5YW5BY1FuTGM3Y1ppWllJbg?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -62,7 +182,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM0dJMWZUMUZZSUdvY2pLc1ZBWF84aFdNSU9qeXZIeFpfUmsxYVJ4ZjVMaktodTBlQkJUTU9xbGhLaEhOYnhXUk5NejJnRjlCd3RKdlp0WFpaU08tVzNJRnMySmtvUWlUUy1DSl83X0FMOWVOa3Z0eV9QajNzdURwSnowT24tZ0UxcG95S2tTejlOak1fc1hXX0RDMG5xRGN1WEhSZklrcXdaLUZ1bXp2M2NHbWd6Qkh3OGUyU1hkQ3Mxdw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -86,7 +206,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pbXRBandvU3FaSmtuMHJsa1liTklWUXppNzhCamhlRWJfUUdVNDV4WVRSV0JReUVZNVprbjVjTUcwbU5jTDhjR0FsLXJSSUpua0tRdXBURVA5NlE?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -110,7 +230,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZW5JUkVEYUVMYW1GN25QNWVyQWlLSXFUSDNoTlhpazlUNkJzWWRBUEp4YTJ6M1FWV3pNd0Vic2l0Nzl6eVN6d0lKTGVhbUxNQndOTnJBZ3pGRXhXeWJaRDlCWkZkNE9WcElsdGhoWWQwUndpMXkwbnF1UXh0RGFGYWtuRkZlVWpSejhFQ2xLUHJaV19sSjA5Q2dGVWNXcFAwQ0RsYlJNWVpZRFp1MEpIRjRaaU04Yjk2TThZUG5B?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -136,7 +256,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 19/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54VnF1UWMxQVl3ZUMtMmJOX2ktTm9YSXYxX09KZ1BlVzVuUUlzQkhWbmd0OURndmNlUW5vaDI4LWlzWmZHYzJRWVpPSkZfWGV0RkJCaTNJNU10Z252eDhLdnZiMHdCeDNt0gFuQVVfeXFMTnRPR1doMGhUV2xCUklJNjE4S1otdjJVa1pjYlhuTDNJUHVUZ0g0cDE0MlZDTzBUMnhRVVA0d20za2tmTjBNNVplTkNNakV4cEJmRVV5Ynl3Rmw4YUFSSXVKRW1DMDFNWmlIZy1CaWc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
