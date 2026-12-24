@@ -1,7 +1,103 @@
 {
-  "atualizado_em": "2026-12-23T07:40:03-03:00",
+  "atualizado_em": "2026-12-24T07:44:34-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-466545a800",
+      "orgao": "Concurso Câmara de Feira de Santana BA: definida banca para 25 vagas de níveis médio e superior",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 24/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTWdpQTVra2FaRmc2UDhlX0FlOUc0VG9vMkEtYzd5cno1anBNUnNfMmxCTkVOSHRaN0VWTDg2bXBVRmE1N2U4QlVBXzEybWY2Y293aDliUUJHV1A2YVVsWjVudEU1ellHd0d3c2dIM3VIMlV0eG0wRjloUUZDSndYOExxM0xQXzlobUdPbkRnRmNEeExTb2ZjdGVLNFUwd2xvMU9vanhWWW1QUzY2aVBhUl82ak5JZFUxVmJQbXVydVZUX2RhTnhxTlVZREt5M2Vkd3czV2FyQWtPa0ZTckl30gHkAUFVX3lxTE5wVVJ3QWFzYjA0ejVXc1ZreklYTUNmTTZtWnd5SExZTWdzRld3RHFMbnBBb3BNYTZVMENkM2EydG44YWRpcTVEY0dEd1pLaHBvaWR5SHMtZm1COThRdnBlWlFmWXh0SnFMSVlrcVo3alVuT0VMekx6SzFpcUVHZHhuNHNBcnZzZEVKUHRUNFJrQXh2QzFydi1QN1dYcDAzdS1TaHozZElud3JfMDhveFVkU291QzRtaHNtcHpyUE5BNFZncU55VUpHU2h2M0wtTkx2eWZneDFDdlBwYXNOcnJEUzR4cA?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-b368564f0d",
+      "orgao": "Concurso Gestão Governamental AP: resultados disponíveis - Estratégia Concursos",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 24/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ud1BTajRORmEwVDZUXzRKdmFXR3lWckxLekVXaFJodXpLUm1LM3FGaWs5a2Jxc0pqdXhpV09PeGgwbHl1dzZubjRHV2VNV0lhNThSSkxJcVAtYUtiZEcwTFpXNFg0N3NYeTdHd2hkSFZWX3d6ZGVGdlBiMnNkdw?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-5148b573d5",
+      "orgao": "Concurso da Câmara Municipal de Feira de Santana já tem banca examinadora definida - Grupo Lome",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 24/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclAzSXJVSFhrTjZaaEhoYk1XRjdRZ21URERnQVRXWU9nWS1hT2pkX1Z4WUNpUUNtQ28wUUt2WTZncGd4cXBJLTlfNGU0OEdjdGpiTTZoTmt6dEtsb2hLMHMyVUxNTkd2eGxJd0haRUZRTTA2WF9zNWpuM3NiOG9HdS0zSGMtaHIwRzhnMUc2N296bnZ5M3B0VEhPb2RpaWtNTjZUS01VZHA?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-1175909c3e",
+      "orgao": "Concurso da Câmara de Feira já tem banca examinadora definida - Câmara Municipal de Feira de Sa",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 24/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY185NWJRMDZtOFZoRElGNC1zRTZ4dDZaY3hPUUROWHVIVC16RWJwSF9ra0dydkFTVFFZY0dlc0Vva05JRENKU3VjcG90ZXFhcS1LUVo3bzVneFZjbXRVUXY4dXN1dURqeDNIRGZma1FlT1YtWjVNdEFHSmZGbURsNlpEZFJQem9uSC05LWVGUWxkVkNGWG8xRGFudUtSdGs?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
     {
       "id": "auto-57678c93e1",
       "orgao": "Prefeitura de Santana da Boa Vista RS abre processo seletivo com 16 vagas - Qconcursos Folha Di",
@@ -14,7 +110,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSTRPUGh4Z0lUUG9CRzY2Tkx1ckJOYXY1WVFsbmRtSl92MzdWbkYwYXJZdHEyLVFnc0lpYzNUcDBFLXJVQkVWOWxOYzhpQnc4ZUZlYnEwdGNjUnhwaWxRSFhsenBsM3gxbFBDTER1TWxrWTM0Q0NsTXJuOWxIcXZrOVNudDVJQk9KQVBlY2R6d0FiNWlnMUg4bGZURFdCa1lySS1pVEpBMA?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +134,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWEtRmN1Y2c4OXBtbEZzUjk4aWtrRzFlOHJrc0U1T1dtV0Z0NW1BSlFpb0FBLWhTZjRKYS1GTmJtcVF6aWJuZ3o5UzNCRmZYR2RXY2pEMkt6WmYwZ2NwMFFCR3JaLTU4WnA1WXJsYXplRlBvWXREakdtN2VmUTRQYnQ4dmdGTHBraFpyWlZfS01tc2x1Q2RSMzVUWW5BLWJpeTh2cVhvSzRLWTZlSW5zRWlHaw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -62,7 +158,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXJrY0pFeTJERlZncFpwcnZ6QXpRZ1JiTVJOZWtmQ0poazR3WHgzbnhLaWxBdnU1ZXJKV0s0VVRnRkJRT2czQXpJblgzTkE4dGpyRHREVkI0RTZDSlVRak5yNkJnNENGTWQyUkF5YlpQR2ZHenBQVDI3MzRaczM0eERGdGhKa0tjSjRUanZoX2wyZXI5UUx3RV9LbVZpTkZCZVQ2TUpTcXFPT2dyaXVuR0c3dWxOdmtvd29wV09PVG51WFZuRWpvcG5UVjQzS0U?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -86,7 +182,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TnVFOVdRM3E0VkRmcmhhU2QzclBYamJBajExVVZPYmpuSl9wMGkyYXdRc2ZnMHpmZE1sZjhvUFhINmplbkFjX1BtLVNTOS02YVhfcEFzcGQ3UHU1RTFRanZ6ZG5sdHc30gFuQVVfeXFMTWZ1Y0gyZW1LWUM3aVhNVXk5eUpwb3cxQWp6bE9ldlRsUUgyLVI4dDM2cWVXa2JZU2FfUWd1Y19HcnBkVkFlWElGRE1xVG1xbFlIR0c5RGJjeERMekl0ZWF1enBFMno3SFlXa01hTWc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -110,7 +206,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObnFWQWdvamVQYy11R05BblUtd2ltZG1wdEVwajhiU0l0bWxpUFZ4UEtpaUUyU3hiLWxYNFdhSjBnZVdpV0xIc1MxcnBzZWdqTThmc082XzJZVmV5ZUZhVjdWNFMyTDdCV1B5MzZqTUN6XzNXSE9ITVl4aHVXSWl1cE1PdGNBYzVfWWtYQ0VPQXhxQ2RsY00wYWRMYw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -135,7 +231,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43VnpLWjFLeHp2WmhaS2EyZEwzd0lGakJXcHpoSmI5NURzem9nZ0lITGRuNi1pRVZ0QXY0ZmxvY0hnS29mMFktbWgySUlVbHZIMjNBMWlJVWlhQ0xWd1FmbFA1N2JhOE1qWTAzTjhKZnRsLWZLSm5B?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -159,7 +255,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 23/12/2026",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRml4bU1EOVBNckNWM2p3UVpidUFMYzJPbnNOQ3NPRUIzVUNpVENOSER0RjFVT2xqUFNDdE1HV0UtaWZqeDMyaVdwNHJQUTNVQmM5UFB1bENEWGg3MndRa2JrcDlseVJGNlRWc2M1RlZIajZ5NC1GYWFZMnRzSUlMeFJ1UDh1SjI5alZCdVN5dVh2Sl9XZXNoUzhOYWFkbThFRllVeW0yYw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
