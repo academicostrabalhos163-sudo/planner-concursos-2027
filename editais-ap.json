@@ -1,7 +1,104 @@
 {
-  "atualizado_em": "2026-12-26T07:26:20-03:00",
+  "atualizado_em": "2026-12-27T07:26:51-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-c51dcabadd",
+      "orgao": "Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de até R$ 7.497,97 - ",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 27/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQalZYMVlJOEVZMFluQ09GMXlScGpybFJ3bnlaRDBQNzI2eEh2bjJWNk05WmxLc2todU9hNlUzZlZGd1VtbWY0M1JCeGhIZFNaZ0FkQ0JHTDRwWVFzRTczZ0p4ZEdsbVBER0dOTlFidXRoU081dVJnX0MwalBpRkx3NnVRcmhQcDAwYmhRLVdRZXUwbkFyQjB4bnZmLU1ZVUczM1FCSmdoQzUzb1NXamkzQWVNSHhMWi13WFYzQW82cEpWZw?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-d1b529e5b6",
+      "orgao": "Câmara Municipal de Feira de Santana define Instituto Consulplan como banca organizadora de con",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 27/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcTN5cl9QRTBTalVEOWdnVjFrUEF1N0xPeG5JVmJ4akNzOVNOTDJlVVBQYkdySVJfcVZISGJSSXZGTlN1S295b3IwM0RwRVd3bWdMUzNmdW50eTltS2tQbG1Ua1hhMVc4dlpIUkU2QnpXNnVkMFZmX3BxcTdtU3JnN3oyVlktSktYaWJMMzJMdnNxNjVFNjBvc05vYXVXejdjTnkzbGxidjdIZVNWZlFLRGhMVGFwWTZkNjYtSXhTUVdtYTFfU0tSR0hPcFVDSlhTUlBJQzRDY2lNbHFidUtZc1BkaU5weFFiOTVv?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-cf21659593",
+      "orgao": "Governo convoca 200 aprovados no concurso da PM do Amapá; chamada é da última turma - G1",
+      "cargo": "Conferir cargos no edital (Administrativo / Gestão)",
+      "area": "Administrativo / Gestão",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 27/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUZ4Y0owLW5QbkFfWjhyQWNEQy02bkhpb0J6SThLTG9FYkl2UjdHNU1CdDBrbTNHQXlQaHJtNU5nMndyTTVjUXRCd2JEa0ZuNXpRUkhXTHdvQkZ0TGxUWXJHdDF5X01hMW1QakFvM3ZsUjdQOVg5cFpGWEtNdTRRSWFhaFRWUXRVbDY5dGhRdzNmM2xSajd2RGRsMzc4NXAzWEpNMlBJTkR1QXdIZjJiT1ZjZkdOSHRjaDFBbGxZTG93Y1FYSm5DMmpBOTJlbUo4eU1j0gHiAUFVX3lxTE9jN09uQ0N5T2pHdlRJM1pINHN0czJtVU5rcEY3OVhqNDd5SnhJa2RkT3liTDBTS3FER3J5UDNSSHFjUnppdlVyLVh5RTVOdC1SUUdMVjZjYl9iaTBxUmpvMTFHRndtcURjMThZN3NhTUVEYVJ4YnIwNGp0aTVFX25rc3VQS1BUMlZFSzZWZUlvQWlrQV8xRHdGX1ppZXJHMnhZOVp0endmUm1wcE1YOWZHSEFtSzNzLWtycGtEWHVxdC1BaTllaFhnZnhYeUVtSmlyV2plMFc2SmUwczFpaERoOHc?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-2a96a2cfd6",
+      "orgao": "UNIFAP - AP retifica concurso público para professor do magistério superior com 11 vagas - PCI ",
+      "cargo": "Conferir cargos no edital (Educação / Administrativo)",
+      "area": "Educação / Administrativo",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 27/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUVhbVhkR1NxZ1phcFYxc0ZBd1Y5M3dIYVllZ0R0T3o5UWxfa0hlS2NNMWhlVVZ4Z29wTzJzLW9ibUJUc2ZPNk9NYXM0dU9fbjB6MzRJNmZrSkc3VUd4Q044MUowcC1NR1dFVXZEcjhoN1lyQ050SlVkdkt0aHFFVWtDUTRxZXo1SXU3SXpIMHRMUER1OTNSNVNDcmNMVjRONG5KVkV6QU5JTWR1WGNUeWNhYUx2QUVmbHljc2cwdVJHZ1RhcXc?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Políticas Públicas",
+        "Ética e Integridade Pública",
+        "Legislação Educacional (LDB / ECA)"
+      ]
+    },
     {
       "id": "auto-e752fe9976",
       "orgao": "Prefeitura de Santana do Seridó RN reabre concurso para odontólogo com 1 vaga - Qconcursos Folh",
@@ -14,7 +111,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSFpYcGtDb2VQN3IxdlNVYTk1M2hZN3VVeEZvaXpTOUhzMHF5VVhOdTdqY1NyeEczUDJrell0SlRIUDVEUzBLRTgzLXVhc1hXS1NNNUxtVGl6WFdCb2NncG5fY3hGQTFCbkxEbXlIUTBRLTBQSFNNQldBekxfLTRaeTZ4ZUJzM2FWRjdUY09XNTl3OWpGSHpfb0YzNl9CUjc3ZWl1dWplOHlNWXhn?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +135,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQak9xNm4tLUNXNmp0eURDOTM1SlVhbURjQjZtTmxWNDh3NmxLYURPeUdQRzhndHVWZGoxc2tnQXRkc1RibFY1Ym16TjRrdEVxUDVFV2Z5bFhlaVR2aFlLX1dxeUpRS0hsa3Y1U3FPV2FWTnduU0dDWHF0ekJDbGtfdUJ6dlBjNDRpZFBEWnNTSnBPUlh5U0xIU2czMFAwdnBQcHN5cGpLVWNhVk1vaVZZ?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -62,7 +159,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpqeXNTdGJZdHJqNEVTaVNGUDZ4QkpCMWtDaTNxaGg5MnFmd3drV09YaWRBbXpHVVR3MTdtcVRMUmRuMzVaWjJGYV9KZ2x6Rm9GUXF6WXFUTFpQY0JJVjlkZXNwdGVIUE1tNWxVX1h1ODJ5eHltX19rZkl4N2NnQnFPVWYwTGxvV2xMenJVSUc3QmFkWEYwanhsVlBDNmZKdVM2NHNpQThmYU1CV1dQOVI1a05uZw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -86,7 +183,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjVUX1pWOWREN1ktaUtNYjNqTTBNN3ZvYnpDQl9GZHRFa2k0d1dlOFpYdmtBd2JrQjJRMlFRcGt3T3VTWmFvVnFVek5aOXVkM2oySGlpQUtFSFR2VXNFVnJ2MG5CcUZIQW04MmdhQVVjbFo3eVpOTzZqZ0xmTmNHY0VDV3B6bmtZNllLWWtIcXphT28?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -110,7 +207,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNjFKN3R0eDZ6VTVJRkRxNlpSR1R3NjNjeGFFOHdzV1JvRVZKS2dYLTFJeXZWZkxZMlltbFBSRU81MnVQY1ZuTDJpU2U2SUdIV1B4bl9TbXY3Vzk0bHpCRW1NRThiUVFielB0Qi1qc3JEWkZ0Tk14Z0F4NzZqMWtQd3owQlV1U1ZtUkF2V3h4WGxaTlgxZWJIY0ZEWUt1Z084ZXdVX19UVjU0Ykc5UXFUX1NOZnUzZEIzTnYxNVNkd3ZyM2c?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -134,7 +231,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkFKZnRMSy15UFFzVV93bFh3dDhZbllRQVRPY1M1ZXpsTllDYlZmbmJjR2dial9veEljNHJYM1BRNUMzZnkycnBDQ3JOdGd0MWJHb0JiOUVTWTdYdGhnOGpsWndkTl9pM2huS0wwNjVXRDBsVlVmT0h6TGJtVGxvQVFMN3N6Q1EyWnlSdDdDWUdGdGxZUVZKQ1Q0bzlvWDJkZmfSAbABQVVfeXFMUDEwSlB6RWtEd1VIVUpacXAxa0hHeTNLbE43aDNhYmxEY21hMDNxMXZESmF6OEVSa1J1SUtOamdoeW10cGFhc2FhdjdmU1d3bUlCNzRpR2dQa3VfcV9uNXg2TkgwQXE0aF9BYXNibGE4c05aMTR3NTAybWpESmlIZ04tS2l6QmhabVJXSnVIRjdjNFRROEN0VllxWExRQUM1SVpQWElYY2xlSmVjUmc4MU0?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -158,7 +255,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96SXJWYThHb1FaSVBCcHAyN19wdjh4UXdjMzNzY1Z3N2dsaTM3ZVNjMWwxSWZOUnNTYXo2OWNZZDR1cmVFdDNDZ2NkdHdwM2JkRi1iak44RlZhdnBHS2dTVGJXMTJHZw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -184,7 +281,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 26/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pTXYtbnkwbVdCRkctVkZ5eVBvZ2xLR3N5aWNNNDMtU3daYjNINEdlQTZ5U1R0UlhGNjVlbjkzVWRha1U5dWRzYzY4LU1aUEVWcDRHVzdvRHRibmlNRW1aWlJ0MnliYTA?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
