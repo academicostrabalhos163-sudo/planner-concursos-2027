@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-27T07:26:51-03:00",
+  "atualizado_em": "2026-12-28T07:45:00-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-d0b0dd653e",
+      "orgao": "Prefeitura de Santana do Acaraú inscreve para concurso e processo seletivo - Blog do Eliomar",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 28/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzJrMzY2QVFUYmhjTmJvWXE4Z2gzYmdWYXNzaUF5cWlRaG43WHlKaEkxOHpHVGFOVEJpQnhqZXpDTlRHSkQ2akktUW5zVW5DZnRWZ3ExaEJVUE5qVlFxSU5MTVNyQ25uVTZKN2Y4NllzaC1Fa3ZzQnFtRkc1NDRnQ1BTTVF1R2VHM2lKdmxNNDh5WG9wZzB4RmtMdU1GN2d0WklV?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
     {
       "id": "auto-c51dcabadd",
       "orgao": "Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de até R$ 7.497,97 - ",
@@ -14,7 +38,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 27/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQalZYMVlJOEVZMFluQ09GMXlScGpybFJ3bnlaRDBQNzI2eEh2bjJWNk05WmxLc2todU9hNlUzZlZGd1VtbWY0M1JCeGhIZFNaZ0FkQ0JHTDRwWVFzRTczZ0p4ZEdsbVBER0dOTlFidXRoU081dVJnX0MwalBpRkx3NnVRcmhQcDAwYmhRLVdRZXUwbkFyQjB4bnZmLU1ZVUczM1FCSmdoQzUzb1NXamkzQWVNSHhMWi13WFYzQW82cEpWZw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +62,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 27/12/2026",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcTN5cl9QRTBTalVEOWdnVjFrUEF1N0xPeG5JVmJ4akNzOVNOTDJlVVBQYkdySVJfcVZISGJSSXZGTlN1S295b3IwM0RwRVd3bWdMUzNmdW50eTltS2tQbG1Ua1hhMVc4dlpIUkU2QnpXNnVkMFZmX3BxcTdtU3JnN3oyVlktSktYaWJMMzJMdnNxNjVFNjBvc05vYXVXejdjTnkzbGxidjdIZVNWZlFLRGhMVGFwWTZkNjYtSXhTUVdtYTFfU0tSR0hPcFVDSlhTUlBJQzRDY2lNbHFidUtZc1BkaU5weFFiOTVv?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -62,7 +86,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 27/12/2026",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUZ4Y0owLW5QbkFfWjhyQWNEQy02bkhpb0J6SThLTG9FYkl2UjdHNU1CdDBrbTNHQXlQaHJtNU5nMndyTTVjUXRCd2JEa0ZuNXpRUkhXTHdvQkZ0TGxUWXJHdDF5X01hMW1QakFvM3ZsUjdQOVg5cFpGWEtNdTRRSWFhaFRWUXRVbDY5dGhRdzNmM2xSajd2RGRsMzc4NXAzWEpNMlBJTkR1QXdIZjJiT1ZjZkdOSHRjaDFBbGxZTG93Y1FYSm5DMmpBOTJlbUo4eU1j0gHiAUFVX3lxTE9jN09uQ0N5T2pHdlRJM1pINHN0czJtVU5rcEY3OVhqNDd5SnhJa2RkT3liTDBTS3FER3J5UDNSSHFjUnppdlVyLVh5RTVOdC1SUUdMVjZjYl9iaTBxUmpvMTFHRndtcURjMThZN3NhTUVEYVJ4YnIwNGp0aTVFX25rc3VQS1BUMlZFSzZWZUlvQWlrQV8xRHdGX1ppZXJHMnhZOVp0endmUm1wcE1YOWZHSEFtSzNzLWtycGtEWHVxdC1BaTllaFhnZnhYeUVtSmlyV2plMFc2SmUwczFpaERoOHc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -86,7 +110,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 27/12/2026",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUVhbVhkR1NxZ1phcFYxc0ZBd1Y5M3dIYVllZ0R0T3o5UWxfa0hlS2NNMWhlVVZ4Z29wTzJzLW9ibUJUc2ZPNk9NYXM0dU9fbjB6MzRJNmZrSkc3VUd4Q044MUowcC1NR1dFVXZEcjhoN1lyQ050SlVkdkt0aHFFVWtDUTRxZXo1SXU3SXpIMHRMUER1OTNSNVNDcmNMVjRONG5KVkV6QU5JTWR1WGNUeWNhYUx2QUVmbHljc2cwdVJHZ1RhcXc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
