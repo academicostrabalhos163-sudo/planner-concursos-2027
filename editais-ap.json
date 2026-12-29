@@ -1,7 +1,56 @@
 {
-  "atualizado_em": "2026-12-28T07:45:00-03:00",
+  "atualizado_em": "2026-12-29T07:42:49-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-f4f472b911",
+      "orgao": "INSCRIÇÕES PARA 244 VAGAS NA EDUCAÇÃO DE SANTANA DO PARAÍSO TERMINAM NESTA SEGUNDA - MaisVip",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 29/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNenFpd3M4a3Z5ZXA4OVFFajFpNmxseENBVFI3dW5pRWs1YlpkU2hTM25VX1VDbERyMXplTEtqZzZ2ajE5VVZMbHduUWRWN0c3VHk2QlktTVdxRmdJdUJmdnpEd2k2bS12WE94Y3poNkVMYW05bW5jaDFROHk0V1llNmtkSlEtY0xIVG5OZU5YQlNKazFqY01oS2k3Uk5KdmdqdnpKSkEwZnEwTGM5cUZlcklxUlVuRG5nUjJUZmt4dVA?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-c20ea04872",
+      "orgao": "Concurso UNIFAP: 11 vagas de professor, até R$ 13,7 mil; inscrições em janeiro - Meu Preparatór",
+      "cargo": "Conferir cargos no edital (Educação / Administrativo)",
+      "area": "Educação / Administrativo",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 29/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEFIMTFGVE5jMHNiWndwZTlwV255U0ZmbkcyMTlxbmVuaUtzN01KZm5ZdmZDSUZDSmtyN3JrVGpjMFZTUmRKclJ1bVdJYkppVy1OVlo1NHlubTg3YlBUUmdrcHlWSkd3cGFZZEMxQ1ZQWEhXQ1AtUmstU3NSX1V3cXEwVzFwQVY1Wk9KSWxvU2l3N0VmNGNKdWFqVU9CUVNmRk0yUlFDOEpWYTZMNG9EMGR3?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Políticas Públicas",
+        "Ética e Integridade Pública",
+        "Legislação Educacional (LDB / ECA)"
+      ]
+    },
     {
       "id": "auto-d0b0dd653e",
       "orgao": "Prefeitura de Santana do Acaraú inscreve para concurso e processo seletivo - Blog do Eliomar",
@@ -14,7 +63,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 28/12/2026",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzJrMzY2QVFUYmhjTmJvWXE4Z2gzYmdWYXNzaUF5cWlRaG43WHlKaEkxOHpHVGFOVEJpQnhqZXpDTlRHSkQ2akktUW5zVW5DZnRWZ3ExaEJVUE5qVlFxSU5MTVNyQ25uVTZKN2Y4NllzaC1Fa3ZzQnFtRkc1NDRnQ1BTTVF1R2VHM2lKdmxNNDh5WG9wZzB4RmtMdU1GN2d0WklV?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
