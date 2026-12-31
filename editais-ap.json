@@ -1,7 +1,56 @@
 {
-  "atualizado_em": "2026-12-30T07:39:19-03:00",
+  "atualizado_em": "2026-12-31T07:42:30-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-b25bb81ef3",
+      "orgao": "Concurso Santana: 15,5 mil inscritos para GCM - Monster Concursos",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 31/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQUFNaVlVOXhCZkNOM010NEVMZm1KeHhhQlQySzBIc1N2bkxZdkE4czFfemVfNHYwOEwwQVUyUl94Qnd3RlQxU0xUUHZCaVNzMHgxWlI4eHlfZjVQN3ExMk9BS1d3bUdUQjRkRENRamxuQkJfaFBQTWtmZFdHZXJWUQ?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-4090672456",
+      "orgao": "Especialização gratuita da UNIFAP tem 112 vagas em Inclusão e IA - PEBSP",
+      "cargo": "Conferir cargos no edital (Educação / Administrativo)",
+      "area": "Educação / Administrativo",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 31/12/2026",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWTJ2ajYwMzRZX20zSk1HX0dwZFU5enBYaXlFalRZRzB3ZkRiS1NmWlMzdVZmSUNWZS0zV0tIY0RDaG5NOVRYQVVEOEhDajNVaDlneEJPd3dmTDR0NkdYcy1FU2lFYXlxbmE3b29jR21SRlkxZkpva3lQRENsQVZwWjRnLVg1dTZ6ZC1kdWRQV1Y?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Políticas Públicas",
+        "Ética e Integridade Pública",
+        "Legislação Educacional (LDB / ECA)"
+      ]
+    },
     {
       "id": "auto-a6a708de91",
       "orgao": "Prefeitura de Santana da Boa Vista RS abre processo seletivo - Qconcursos Folha Dirigida",
@@ -14,7 +63,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 30/12/2026",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWi1ReExMYmk4M1BlQ1NEYUdYb0hRVHdmQmwzMHRoWG1kbTdFX2wzQVh6OTlVd3FQeDBRbVkxUkR1VjVBWVlsREdrU0o5Z1FfWXpXWXkwVXZTZkp2T2x1elR5T19KU3MyYktpTjcxQkZHSkF2dTczTTZ1ZmJQRGlUQXdSTGVqLWxtbU5tS2ZIT0NYbUdpWmc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +87,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 30/12/2026",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVNzdXd3M0tFZVVvWTNBVm1DRmtXNUtRMUtDalIxbU9jbFV5dTJJMzJoM0JrOC1Rd1ZFVzJ6QlpkMmxNR0tYTWZNY1lYajlMUzEzQU1NLWhDanozdUVCRUR6RmhaZkZHTVVqT1A3RklmQV90VWd3aWVNNWZ1M0xiaQ?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -64,7 +113,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 30/12/2026",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rbGh0dmI0TUVPaGtPMHBkcndtQktjemlicXkyVDFicTFMVkpST2FyY3JCN1FKWmRySGc0Ny1fRFBJV2FYdGI3RWdqR0staHNXcUJ6d0dSLWZON256eHZlM3diUHJoUk90eDlPaWZYVG5GY0xQU0HSAXtBVV95cUxQckpHU0VlVzZyWUw2eGY4Um40NVpndk91cFpCRlI1Q1h4dWRDazlmc3Q1RU5ob3FXSjJjVFVTX01IYU5FcnJheXNEZk05bVd1cklqOUMxQVRFdmVPNnUyWGp4cHEwQU1ZemZDaWpnNW1KdzBpTmkzcTdXNGc?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -90,7 +139,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 30/12/2026",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KV09lMk50V01VVTJ0cjZQdTEzWFNaRG1QTmFWSERLUFNGSEU5djRWNElTMlE4a2FsVWpTblk2REpXQ0dCclN1WkdsQV9BZ2dMQ0FyRDg2TnVpamRYaFBFZXBJbVZfZzlFSDI3WXdpS09QRVBSUFc2Q3NDOA?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
