@@ -1,7 +1,81 @@
 {
-  "atualizado_em": "2027-01-01T07:40:35-03:00",
+  "atualizado_em": "2027-01-02T07:26:16-03:00",
   "fonte": "GitHub Actions · Todos os Concursos do Amapá (Todas as Áreas + Policial)",
   "editais": [
+    {
+      "id": "auto-4c55f30e29",
+      "orgao": "Prefeitura de Amargosa abre concurso público com 60 vagas para professores; salários chegam a R",
+      "cargo": "Conferir cargos no edital (Educação / Administrativo)",
+      "area": "Educação / Administrativo",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 02/01/2027",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWWhYWHVKZ1hGTXVjaDhzcHNtVGtwazhaQUhoYm5zeFUwTU5sS2Nyb2tIQk41NkdMM0R2WHFIZkRPZm9uZUFiMk9QQ3hMLTYydkkzWTJQN1ZuU2ZZclMwYVJPNGV1MGR4YnRTaW05c1pSMjcxRldvaWhsTmlfYmNqTFhxeHZiTVRTNkt5azA0VU9MZWtadmdxeDZGWDJEQ2FYOHRCQzhwRlRpVWFJT3dqeWg3VFBNbElXcnpvRkY4bGtoUGdxRkNWYVNvWlFaN01SYXNYbVA3RDhQNTds0gHrAUFVX3lxTE5QUEpaVGpEWXIzb3g4S1M0NmNucmExTWlFNUJmai1sbXJSLThKNkFqNTlHb1pvenlObExyWkQyRk53dW5vdUxsWnBKM2d5Nm1adFpIRjd4akY1NmtWR2NMalZKb3RLcUtnd2FYWE1HejE5cVY5blVCdnZtVjBjSGY5aUFMWnlxMEV5djF5M0pETUswZjZCYkpYYTlwSVFyLW5zRWw2Q3VBVlVsSXYyaUg3aTZSRkNhdURWcUQ0dFhucHJTMVVaU1Zmek5uckN5dGZqcTFCekV1LUN0WEZ0SUhVa3BmeGVrcW5qOXM?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Políticas Públicas",
+        "Ética e Integridade Pública",
+        "Legislação Educacional (LDB / ECA)"
+      ]
+    },
+    {
+      "id": "auto-02b935540e",
+      "orgao": "Feira de Santana é selecionada em edital federal e receberá recursos para ampliar arborização u",
+      "cargo": "Conferir cargos no edital (Municipal / Geral)",
+      "area": "Municipal / Geral",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 02/01/2027",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lWll3R211NjNpVl9JaEdJeW9uamc1a2NIOXQzMHNFS04xS05ZZUFJYXFERDc2MERTdlNRSWZHZk1mejJ0NUJDU3JmY29yM2xfaV84VU5SemNES0tVWWhSZnFTVFdpR1gzUDJyR2oxQ2JzUnMy?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Arquivologia",
+        "Ética e Integridade Pública"
+      ]
+    },
+    {
+      "id": "auto-7b9099f48a",
+      "orgao": "Especialização em Ciência de Dados da UNIFAP tem 56 vagas abertas - PEBSP",
+      "cargo": "Conferir cargos no edital (Educação / Administrativo)",
+      "area": "Educação / Administrativo",
+      "esfera": "Amapá (Captado automaticamente)",
+      "status": "Aberto / Previsto",
+      "banca": "Conferir no link",
+      "vagas": "Ver edital",
+      "remuneracao": "Ver edital",
+      "prazo": "Captado em 02/01/2027",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUi05U19CUTZWTDRscjY4cTlkSEhteFdtNF96QnR0NE8xVVNscWJqUUlUUWdyNGZ3TnJwUk43YVI5YS1iODZ6c1Q0b1JST196VFktd0tiRHByeXFSUWVhZnc1enFsallVcThMRy1YdW04NzVGdUNWQzI4TmQzMmhGU0tKWGpaZlBVTUR5MVh3Yjk2Zw?oc=5",
+      "novo": true,
+      "materias": [
+        "Língua Portuguesa",
+        "Raciocínio Lógico e Estatística",
+        "Noções de Informática",
+        "Direito Constitucional",
+        "Direito Administrativo",
+        "Administração Geral, Pública e Materiais",
+        "Políticas Públicas",
+        "Ética e Integridade Pública",
+        "Legislação Educacional (LDB / ECA)"
+      ]
+    },
     {
       "id": "auto-02c71312e9",
       "orgao": "Concurso Santana AP: mais de 15 mil inscritos - Monster Concursos",
@@ -14,7 +88,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 01/01/2027",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3hhZUk1LVI5V0FVVVJLRHVLdHNOcDVXVGtLYzZfX3FfVXJSNjlMb0tOMUR3RUdxYXZyVjdUMmFhRmFHYjRNcWM0Mkl1cUZ3dmlFQ3BJNm1XLTZiZ3A4NEQzRm9EMkEwRHViWU5hR2NDeGdTWVdGUDBTVkZRdVdpNlpxYzZzdw?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
@@ -38,7 +112,7 @@
       "remuneracao": "Ver edital",
       "prazo": "Captado em 01/01/2027",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTBmMjhMcDNpZUJHdVZSN0xNMWJvNnRKd18xdGV0M3ZlVUtYSTBCV3pGSUFFRXpqZFpuUEJOOWdnQVVoVnJJRUwyd1VwRm10bnZGZGxQVzNRVFRJclJlZEE4ZzY1ZGx3aDBLcFpXVFluMlFfSkM4aFcwMmZiUF9OMU91VlpsNmNqQnNKSjZwVzZRSE0?oc=5",
-      "novo": true,
+      "novo": false,
       "materias": [
         "Língua Portuguesa",
         "Raciocínio Lógico e Estatística",
